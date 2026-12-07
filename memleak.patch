@@ -1,0 +1,25 @@
+--- a/src/common/clib-package.c
++++ b/src/common/clib-package.c
+@@ -661,11 +661,20 @@
+ #else
+       res = http_get(json_url);
+ #endif
++      if (!res) {
++        goto download;
++      }   
++
+       json = res->data;
+       _debug("status: %d", res->status);
+-      if (!res || !res->ok) {
++
++      if (!res->ok) {
++        http_get_free(res);
++        json = NULL;
++        res = NULL;
+         goto download;
+-      }
++      }    
++
+       log = "fetch";
+     }
+   }
