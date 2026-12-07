@@ -1,0 +1,401 @@
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../src/common/clib-package.o ../../src/common/clib-package.c
+../../src/common/clib-package.c: In function ‘fetch_package_file_thread’:
+../../src/common/clib-package.c:1005:10: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+ 1005 |   return (void *)rc;
+      |          ^
+../../src/common/clib-package.c: In function ‘clib_package_install_executable’:
+../../src/common/clib-package.c:1154:7: warning: implicit declaration of function ‘realpath’ [-Wimplicit-function-declaration]
+ 1154 |       realpath(opts.prefix, path);
+      |       ^~~~~~~~
+../../src/common/clib-package.c:1160:5: warning: implicit declaration of function ‘setenv’; did you mean ‘getenv’? [-Wimplicit-function-declaration]
+ 1160 |     setenv("PREFIX", path, 1);
+      |     ^~~~~~
+      |     getenv
+../../src/common/clib-package.c: In function ‘clib_package_install’:
+../../src/common/clib-package.c:1474:5: warning: implicit declaration of function ‘usleep’; did you mean ‘sleep’? [-Wimplicit-function-declaration]
+ 1474 |     usleep(1024 * 10);
+      |     ^~~~~~
+      |     sleep
+../../src/common/clib-package.c:1575:47: warning: passing argument 2 of ‘clib_package_install_executable’ discards ‘const’ qualifier from pointer target type [-Wdiscarded-qualifiers]
+ 1575 |     rc = clib_package_install_executable(pkg, dir, verbose);
+      |                                               ^~~
+../../src/common/clib-package.c:1066:64: note: expected ‘char *’ but argument is of type ‘const char *’
+ 1066 | int clib_package_install_executable(clib_package_t *pkg, char *dir,
+      |                                                          ~~~~~~^~~
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../src/common/clib-cache.o ../../src/common/clib-cache.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/asprintf/asprintf.o ../../deps/asprintf/asprintf.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/case/case.o ../../deps/case/case.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/commander/commander.o ../../deps/commander/commander.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/console-colors/console-colors.o ../../deps/console-colors/console-colors.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/copy/copy.o ../../deps/copy/copy.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/debug/debug.o ../../deps/debug/debug.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/fs/fs.o ../../deps/fs/fs.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-element-by-id/get-element-by-id.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/attribute.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/char_ref.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/error.c
+../../deps/gumbo-parser/error.c:30:21: warning: ‘kMessageBufferSize’ defined but not used [-Wunused-const-variable=]
+   30 | static const size_t kMessageBufferSize = 256;
+      |                     ^~~~~~~~~~~~~~~~~~
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/parser.c
+../../deps/gumbo-parser/parser.c:550:27: warning: ‘get_current_template_insertion_mode’ defined but not used [-Wunused-function]
+  550 | static GumboInsertionMode get_current_template_insertion_mode(
+      |                           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../deps/gumbo-parser/parser.c:546:13: warning: ‘pop_template_insertion_mode’ defined but not used [-Wunused-function]
+  546 | static void pop_template_insertion_mode(GumboParser* parser) {
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+../../deps/gumbo-parser/parser.c:540:13: warning: ‘push_template_insertion_mode’ defined but not used [-Wunused-function]
+  540 | static void push_template_insertion_mode(
+      |             ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_buffer.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/string_piece.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tag.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/tokenizer.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/utf8.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/util.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-parser/vector.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/gumbo-text-content/gumbo-text-content.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/hash/hash.o ../../deps/hash/hash.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/http-get/http-get.o ../../deps/http-get/http-get.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/list/list.o ../../deps/list/list.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/list/list_iterator.o ../../deps/list/list_iterator.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/list/list_node.o ../../deps/list/list_node.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/mkdirp/mkdirp.o ../../deps/mkdirp/mkdirp.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/occurrences/occurrences.o ../../deps/occurrences/occurrences.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/parse-repo/parse-repo.o ../../deps/parse-repo/parse-repo.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/parson/parson.o ../../deps/parson/parson.c
+../../deps/parson/parson.c: In function ‘remove_comments’:
+../../deps/parson/parson.c:280:13: warning: this ‘for’ clause does not guard... [-Wmisleading-indentation]
+  280 |             for (i = 0; i < (ptr - string) + end_token_len; i++)
+      |             ^~~
+../../deps/parson/parson.c:282:17: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘for’
+  282 |                 string = ptr + end_token_len - 1;
+      |                 ^~~~~~
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/path-join/path-join.o ../../deps/path-join/path-join.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/path-normalize/path-normalize.o ../../deps/path-normalize/path-normalize.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/rimraf/rimraf.o ../../deps/rimraf/rimraf.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/str-concat/str-concat.o ../../deps/str-concat/str-concat.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-ends-with/str-ends-with.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/str-flatten/str-flatten.o ../../deps/str-flatten/str-flatten.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/str-replace/str-replace.o ../../deps/str-replace/str-replace.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/str-starts-with/str-starts-with.o ../../deps/str-starts-with/str-starts-with.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/strdup/strdup.o ../../deps/strdup/strdup.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/substr/substr.o ../../deps/substr/substr.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/tempdir/tempdir.o ../../deps/tempdir/tempdir.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/trim/trim.o ../../deps/trim/trim.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/which/which.o ../../deps/which/which.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/wiki-registry/wiki-registry.o ../../deps/wiki-registry/wiki-registry.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o ../../deps/wildcardcmp/wildcardcmp.o ../../deps/wildcardcmp/wildcardcmp.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-dependency-new.o package-dependency-new.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-dependency-new.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-dependency-new -lcurl
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-install-dependencies.o package-install-dependencies.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-install-dependencies.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-install-dependencies -lcurl
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-install-dev-dependencies.o package-install-dev-dependencies.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-install-dev-dependencies.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-install-dev-dependencies -lcurl
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-install.o package-install.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-install.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-install -lcurl
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-load-from-manifest.o package-load-from-manifest.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-load-from-manifest.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-load-from-manifest -lcurl
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-load-manifest-file.o package-load-manifest-file.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-load-manifest-file.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-load-manifest-file -lcurl
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-new-from-slug.o package-new-from-slug.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-new-from-slug.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-new-from-slug -lcurl
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-new.o package-new.c
+In file included from ../../deps/describe/describe.h:15,
+                 from package-new.c:2:
+package-new.c: In function ‘main’:
+../../deps/assertion-macros/assertion-macros.h:146:9: warning: format ‘%s’ expects argument of type ‘char *’, but argument 4 has type ‘void *’ [-Wformat=]
+  146 |       , "Assertion error: \"%s\" == \"%s\" (%s:%d)\n"           \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+package-new.c:49:7: note: in expansion of macro ‘assert_str_equal’
+   49 |       assert_str_equal("foo.h", list_at(pkg->src, 0)->val);
+      |       ^~~~~~~~~~~~~~~~
+../../deps/assertion-macros/assertion-macros.h:146:40: note: format string is defined here
+  146 |       , "Assertion error: \"%s\" == \"%s\" (%s:%d)\n"           \
+      |                                       ~^
+      |                                        |
+      |                                        char *
+      |                                       %p
+../../deps/assertion-macros/assertion-macros.h:146:9: warning: format ‘%s’ expects argument of type ‘char *’, but argument 4 has type ‘void *’ [-Wformat=]
+  146 |       , "Assertion error: \"%s\" == \"%s\" (%s:%d)\n"           \
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+package-new.c:50:7: note: in expansion of macro ‘assert_str_equal’
+   50 |       assert_str_equal("foo.c", list_at(pkg->src, 1)->val);
+      |       ^~~~~~~~~~~~~~~~
+../../deps/assertion-macros/assertion-macros.h:146:40: note: format string is defined here
+  146 |       , "Assertion error: \"%s\" == \"%s\" (%s:%d)\n"           \
+      |                                       ~^
+      |                                        |
+      |                                        char *
+      |                                       %p
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-new.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-new -lcurl
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-parse-author.o package-parse-author.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-parse-author.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-parse-author -lcurl
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-parse-name.o package-parse-name.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-parse-name.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-parse-name -lcurl
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-parse-version.o package-parse-version.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-parse-version.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-parse-version -lcurl
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g   -c -o package-url.o package-url.c
+cc -std=c99 -Wall -I../../src/common -I../../deps -DHAVE_PTHREADS -pthread -g package-url.o ../../src/common/clib-package.o ../../src/common/clib-cache.o ../../deps/asprintf/asprintf.o ../../deps/case/case.o ../../deps/commander/commander.o ../../deps/console-colors/console-colors.o ../../deps/copy/copy.o ../../deps/debug/debug.o ../../deps/fs/fs.o ../../deps/gumbo-get-element-by-id/get-element-by-id.o ../../deps/gumbo-get-elements-by-tag-name/get-elements-by-tag-name.o ../../deps/gumbo-parser/attribute.o ../../deps/gumbo-parser/char_ref.o ../../deps/gumbo-parser/error.o ../../deps/gumbo-parser/parser.o ../../deps/gumbo-parser/string_buffer.o ../../deps/gumbo-parser/string_piece.o ../../deps/gumbo-parser/tag.o ../../deps/gumbo-parser/tokenizer.o ../../deps/gumbo-parser/utf8.o ../../deps/gumbo-parser/util.o ../../deps/gumbo-parser/vector.o ../../deps/gumbo-text-content/gumbo-text-content.o ../../deps/hash/hash.o ../../deps/http-get/http-get.o ../../deps/list/list.o ../../deps/list/list_iterator.o ../../deps/list/list_node.o ../../deps/mkdirp/mkdirp.o ../../deps/occurrences/occurrences.o ../../deps/parse-repo/parse-repo.o ../../deps/parson/parson.o ../../deps/path-join/path-join.o ../../deps/path-normalize/path-normalize.o ../../deps/rimraf/rimraf.o ../../deps/str-concat/str-concat.o ../../deps/str-ends-with/str-ends-with.o ../../deps/str-flatten/str-flatten.o ../../deps/str-replace/str-replace.o ../../deps/str-starts-with/str-starts-with.o ../../deps/strdup/strdup.o ../../deps/substr/substr.o ../../deps/tempdir/tempdir.o ../../deps/trim/trim.o ../../deps/which/which.o ../../deps/wiki-registry/wiki-registry.o ../../deps/wildcardcmp/wildcardcmp.o -o package-url -lcurl
+valgrind --leak-check=full --error-exitcode=3 ./package-dependency-new || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-install-dependencies || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-install-dev-dependencies || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-install || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-load-from-manifest || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-load-manifest-file || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-new-from-slug || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-new || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-parse-author || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-parse-name || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-parse-version || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-url || exit 1;
+==53523== Memcheck, a memory error detector
+==53523== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==53523== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==53523== Command: ./package-dependency-new
+==53523== 
+
+  clib_package_dependency_new
+[39;49;32;49m    ✓[39;49m[39;49;37;49m should return NULL when given bad input
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should return a clib-dependency when given valid input
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should transform "*" to "master"
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should default to "clibs" when no repo author is given
+[39;49m
+==53523== 
+==53523== HEAP SUMMARY:
+==53523==     in use at exit: 0 bytes in 0 blocks
+==53523==   total heap usage: 4,298 allocs, 4,298 frees, 230,301 bytes allocated
+==53523== 
+==53523== All heap blocks were freed -- no leaks are possible
+==53523== 
+==53523== For lists of detected and suppressed errors, rerun with: -s
+==53523== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==53524== Memcheck, a memory error detector
+==53524== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==53524== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==53524== Command: ./package-install-dependencies
+==53524== 
+
+  clib_package_install_dependencies
+[39;49;32;49m    ✓[39;49m[39;49;37;49m should return -1 when given a bad package
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should install the dep in its own directory
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should install the dependency's package.json
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should install the dependency's sources
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should install the dependency's dependencies
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should handle unresolved packages
+[39;49m
+==53524== 
+==53524== HEAP SUMMARY:
+==53524==     in use at exit: 1,338,139 bytes in 19,246 blocks
+==53524==   total heap usage: 240,136 allocs, 220,890 frees, 21,223,971 bytes allocated
+==53524== 
+==53524== 7 bytes in 1 blocks are definitely lost in loss record 8 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x142374: strdup (strdup.c:24)
+==53524==    by 0x120C22: clib_package_install (clib-package.c:1383)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C0B7: main (package-install-dependencies.c:24)
+==53524== 
+==53524== 7 bytes in 1 blocks are definitely lost in loss record 9 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x142374: strdup (strdup.c:24)
+==53524==    by 0x120C22: clib_package_install (clib-package.c:1383)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x1215AD: clib_package_install (clib-package.c:1579)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C2CB: main (package-install-dependencies.c:34)
+==53524== 
+==53524== 7 bytes in 1 blocks are definitely lost in loss record 10 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x142374: strdup (strdup.c:24)
+==53524==    by 0x120C22: clib_package_install (clib-package.c:1383)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x1215AD: clib_package_install (clib-package.c:1579)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C47C: main (package-install-dependencies.c:43)
+==53524== 
+==53524== 7 bytes in 1 blocks are definitely lost in loss record 11 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x142374: strdup (strdup.c:24)
+==53524==    by 0x120C22: clib_package_install (clib-package.c:1383)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x1215AD: clib_package_install (clib-package.c:1579)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C690: main (package-install-dependencies.c:53)
+==53524== 
+==53524== 7 bytes in 1 blocks are definitely lost in loss record 12 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x142374: strdup (strdup.c:24)
+==53524==    by 0x120C22: clib_package_install (clib-package.c:1383)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x1215AD: clib_package_install (clib-package.c:1579)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11CD5A: main (package-install-dependencies.c:85)
+==53524== 
+==53524== 22 bytes in 2 blocks are definitely lost in loss record 27 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x142374: strdup (strdup.c:24)
+==53524==    by 0x120C22: clib_package_install (clib-package.c:1383)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C2CB: main (package-install-dependencies.c:34)
+==53524== 
+==53524== 22 bytes in 2 blocks are definitely lost in loss record 28 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x142374: strdup (strdup.c:24)
+==53524==    by 0x120C22: clib_package_install (clib-package.c:1383)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C47C: main (package-install-dependencies.c:43)
+==53524== 
+==53524== 94 (64 direct, 30 indirect) bytes in 2 blocks are definitely lost in loss record 123 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11C038: main (package-install-dependencies.c:22)
+==53524== 
+==53524== 94 (64 direct, 30 indirect) bytes in 2 blocks are definitely lost in loss record 124 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11D927: install_packages (clib-package.c:370)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x1215AD: clib_package_install (clib-package.c:1579)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C0B7: main (package-install-dependencies.c:24)
+==53524== 
+==53524== 94 (64 direct, 30 indirect) bytes in 2 blocks are definitely lost in loss record 125 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11C24C: main (package-install-dependencies.c:32)
+==53524== 
+==53524== 94 (64 direct, 30 indirect) bytes in 2 blocks are definitely lost in loss record 126 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11D927: install_packages (clib-package.c:370)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x1215AD: clib_package_install (clib-package.c:1579)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C2CB: main (package-install-dependencies.c:34)
+==53524== 
+==53524== 94 (64 direct, 30 indirect) bytes in 2 blocks are definitely lost in loss record 127 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11C3FD: main (package-install-dependencies.c:41)
+==53524== 
+==53524== 94 (64 direct, 30 indirect) bytes in 2 blocks are definitely lost in loss record 128 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11D927: install_packages (clib-package.c:370)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x1215AD: clib_package_install (clib-package.c:1579)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C47C: main (package-install-dependencies.c:43)
+==53524== 
+==53524== 94 (64 direct, 30 indirect) bytes in 2 blocks are definitely lost in loss record 129 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11C611: main (package-install-dependencies.c:51)
+==53524== 
+==53524== 94 (64 direct, 30 indirect) bytes in 2 blocks are definitely lost in loss record 130 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11D927: install_packages (clib-package.c:370)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C690: main (package-install-dependencies.c:53)
+==53524== 
+==53524== 94 (64 direct, 30 indirect) bytes in 2 blocks are definitely lost in loss record 131 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11D927: install_packages (clib-package.c:370)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x1215AD: clib_package_install (clib-package.c:1579)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11CD5A: main (package-install-dependencies.c:85)
+==53524== 
+==53524== 128 bytes in 32 blocks are definitely lost in loss record 159 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x11F866: fetch_package_file_thread (clib-package.c:999)
+==53524==    by 0x49C4B63: start_thread (pthread_create.c:447)
+==53524==    by 0x4A51C83: clone (clone.S:100)
+==53524== 
+==53524== 188 (128 direct, 60 indirect) bytes in 4 blocks are definitely lost in loss record 176 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11D927: install_packages (clib-package.c:370)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C0B7: main (package-install-dependencies.c:24)
+==53524== 
+==53524== 188 (128 direct, 60 indirect) bytes in 4 blocks are definitely lost in loss record 177 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11D927: install_packages (clib-package.c:370)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C2CB: main (package-install-dependencies.c:34)
+==53524== 
+==53524== 188 (128 direct, 60 indirect) bytes in 4 blocks are definitely lost in loss record 178 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11D927: install_packages (clib-package.c:370)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C47C: main (package-install-dependencies.c:43)
+==53524== 
+==53524== 282 (192 direct, 90 indirect) bytes in 6 blocks are definitely lost in loss record 199 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11D927: install_packages (clib-package.c:370)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x1215AD: clib_package_install (clib-package.c:1579)
+==53524==    by 0x11D948: install_packages (clib-package.c:374)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11C690: main (package-install-dependencies.c:53)
+==53524== 
+==53524== 376 (256 direct, 120 indirect) bytes in 8 blocks are definitely lost in loss record 212 of 343
+==53524==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53524==    by 0x13B87C: http_get_shared (http-get.c:46)
+==53524==    by 0x11E8F1: clib_package_new_from_slug_with_package_name (clib-package.c:660)
+==53524==    by 0x11EFB2: clib_package_new_from_slug (clib-package.c:796)
+==53524==    by 0x11D927: install_packages (clib-package.c:370)
+==53524==    by 0x1216DD: clib_package_install_dependencies (clib-package.c:1615)
+==53524==    by 0x11CD5A: main (package-install-dependencies.c:85)
+==53524== 
+==53524== LEAK SUMMARY:
+==53524==    definitely lost: 1,615 bytes in 85 blocks
+==53524==    indirectly lost: 660 bytes in 44 blocks
+==53524==      possibly lost: 0 bytes in 0 blocks
+==53524==    still reachable: 1,335,864 bytes in 19,117 blocks
+==53524==         suppressed: 0 bytes in 0 blocks
+==53524== Reachable blocks (those to which a pointer was found) are not shown.
+==53524== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==53524== 
+==53524== For lists of detected and suppressed errors, rerun with: -s
+==53524== ERROR SUMMARY: 22 errors from 22 contexts (suppressed: 0 from 0)
+make: *** [Makefile:20: test] Error 1
+rm package-parse-name.o package-url.o package-parse-author.o package-install.o package-load-manifest-file.o package-parse-version.o package-new.o package-dependency-new.o package-install-dev-dependencies.o package-new-from-slug.o package-install-dependencies.o package-load-from-manifest.o
