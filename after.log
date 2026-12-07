@@ -1,0 +1,127 @@
+valgrind --leak-check=full --error-exitcode=3 ./package-dependency-new || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-install-dependencies || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-install-dev-dependencies || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-install || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-load-from-manifest || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-load-manifest-file || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-new-from-slug || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-new || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-parse-author || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-parse-name || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-parse-version || exit 1;  valgrind --leak-check=full --error-exitcode=3 ./package-url || exit 1;
+==53737== Memcheck, a memory error detector
+==53737== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==53737== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==53737== Command: ./package-dependency-new
+==53737== 
+
+  clib_package_dependency_new
+[39;49;32;49m    ✓[39;49m[39;49;37;49m should return NULL when given bad input
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should return a clib-dependency when given valid input
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should transform "*" to "master"
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should default to "clibs" when no repo author is given
+[39;49m
+==53737== 
+==53737== HEAP SUMMARY:
+==53737==     in use at exit: 0 bytes in 0 blocks
+==53737==   total heap usage: 4,298 allocs, 4,298 frees, 230,301 bytes allocated
+==53737== 
+==53737== All heap blocks were freed -- no leaks are possible
+==53737== 
+==53737== For lists of detected and suppressed errors, rerun with: -s
+==53737== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==53738== Memcheck, a memory error detector
+==53738== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==53738== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==53738== Command: ./package-install-dependencies
+==53738== 
+
+  clib_package_install_dependencies
+[39;49;32;49m    ✓[39;49m[39;49;37;49m should return -1 when given a bad package
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should install the dep in its own directory
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should install the dependency's package.json
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should install the dependency's sources
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should install the dependency's dependencies
+[39;49m[39;49;32;49m    ✓[39;49m[39;49;37;49m should handle unresolved packages
+[39;49m
+==53738== 
+==53738== HEAP SUMMARY:
+==53738==     in use at exit: 1,319,471 bytes in 19,155 blocks
+==53738==   total heap usage: 240,136 allocs, 220,981 frees, 21,607,936 bytes allocated
+==53738== 
+==53738== 7 bytes in 1 blocks are definitely lost in loss record 8 of 323
+==53738==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53738==    by 0x142391: strdup (strdup.c:24)
+==53738==    by 0x120C3F: clib_package_install (clib-package.c:1392)
+==53738==    by 0x11D948: install_packages (clib-package.c:374)
+==53738==    by 0x1216FA: clib_package_install_dependencies (clib-package.c:1624)
+==53738==    by 0x11C0B7: main (package-install-dependencies.c:24)
+==53738== 
+==53738== 7 bytes in 1 blocks are definitely lost in loss record 9 of 323
+==53738==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53738==    by 0x142391: strdup (strdup.c:24)
+==53738==    by 0x120C3F: clib_package_install (clib-package.c:1392)
+==53738==    by 0x11D948: install_packages (clib-package.c:374)
+==53738==    by 0x1216FA: clib_package_install_dependencies (clib-package.c:1624)
+==53738==    by 0x1215CA: clib_package_install (clib-package.c:1588)
+==53738==    by 0x11D948: install_packages (clib-package.c:374)
+==53738==    by 0x1216FA: clib_package_install_dependencies (clib-package.c:1624)
+==53738==    by 0x11C2CB: main (package-install-dependencies.c:34)
+==53738== 
+==53738== 7 bytes in 1 blocks are definitely lost in loss record 10 of 323
+==53738==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53738==    by 0x142391: strdup (strdup.c:24)
+==53738==    by 0x120C3F: clib_package_install (clib-package.c:1392)
+==53738==    by 0x11D948: install_packages (clib-package.c:374)
+==53738==    by 0x1216FA: clib_package_install_dependencies (clib-package.c:1624)
+==53738==    by 0x1215CA: clib_package_install (clib-package.c:1588)
+==53738==    by 0x11D948: install_packages (clib-package.c:374)
+==53738==    by 0x1216FA: clib_package_install_dependencies (clib-package.c:1624)
+==53738==    by 0x11C47C: main (package-install-dependencies.c:43)
+==53738== 
+==53738== 7 bytes in 1 blocks are definitely lost in loss record 11 of 323
+==53738==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53738==    by 0x142391: strdup (strdup.c:24)
+==53738==    by 0x120C3F: clib_package_install (clib-package.c:1392)
+==53738==    by 0x11D948: install_packages (clib-package.c:374)
+==53738==    by 0x1216FA: clib_package_install_dependencies (clib-package.c:1624)
+==53738==    by 0x1215CA: clib_package_install (clib-package.c:1588)
+==53738==    by 0x11D948: install_packages (clib-package.c:374)
+==53738==    by 0x1216FA: clib_package_install_dependencies (clib-package.c:1624)
+==53738==    by 0x11C690: main (package-install-dependencies.c:53)
+==53738== 
+==53738== 7 bytes in 1 blocks are definitely lost in loss record 12 of 323
+==53738==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53738==    by 0x142391: strdup (strdup.c:24)
+==53738==    by 0x120C3F: clib_package_install (clib-package.c:1392)
+==53738==    by 0x11D948: install_packages (clib-package.c:374)
+==53738==    by 0x1216FA: clib_package_install_dependencies (clib-package.c:1624)
+==53738==    by 0x1215CA: clib_package_install (clib-package.c:1588)
+==53738==    by 0x11D948: install_packages (clib-package.c:374)
+==53738==    by 0x1216FA: clib_package_install_dependencies (clib-package.c:1624)
+==53738==    by 0x11CD5A: main (package-install-dependencies.c:85)
+==53738== 
+==53738== 22 bytes in 2 blocks are definitely lost in loss record 27 of 323
+==53738==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53738==    by 0x142391: strdup (strdup.c:24)
+==53738==    by 0x120C3F: clib_package_install (clib-package.c:1392)
+==53738==    by 0x11D948: install_packages (clib-package.c:374)
+==53738==    by 0x1216FA: clib_package_install_dependencies (clib-package.c:1624)
+==53738==    by 0x11C2CB: main (package-install-dependencies.c:34)
+==53738== 
+==53738== 22 bytes in 2 blocks are definitely lost in loss record 28 of 323
+==53738==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53738==    by 0x142391: strdup (strdup.c:24)
+==53738==    by 0x120C3F: clib_package_install (clib-package.c:1392)
+==53738==    by 0x11D948: install_packages (clib-package.c:374)
+==53738==    by 0x1216FA: clib_package_install_dependencies (clib-package.c:1624)
+==53738==    by 0x11C47C: main (package-install-dependencies.c:43)
+==53738== 
+==53738== 128 bytes in 32 blocks are definitely lost in loss record 146 of 323
+==53738==    at 0x4846828: malloc (in /usr/libexec/valgrind/vgpreload_memcheck-amd64-linux.so)
+==53738==    by 0x11F883: fetch_package_file_thread (clib-package.c:1008)
+==53738==    by 0x49C4B63: start_thread (pthread_create.c:447)
+==53738==    by 0x4A51C83: clone (clone.S:100)
+==53738== 
+==53738== LEAK SUMMARY:
+==53738==    definitely lost: 207 bytes in 41 blocks
+==53738==    indirectly lost: 0 bytes in 0 blocks
+==53738==      possibly lost: 0 bytes in 0 blocks
+==53738==    still reachable: 1,319,264 bytes in 19,114 blocks
+==53738==         suppressed: 0 bytes in 0 blocks
+==53738== Reachable blocks (those to which a pointer was found) are not shown.
+==53738== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==53738== 
+==53738== For lists of detected and suppressed errors, rerun with: -s
+==53738== ERROR SUMMARY: 8 errors from 8 contexts (suppressed: 0 from 0)
+make: *** [Makefile:20: test] Error 1
